@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+.dart_tool/
+.packages
+build/
+.gradle/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Build outputs
+*.jar
+*.class
+target/
+
+# GStack local data
+.gstack/
+
+# Wiki (separate git repo)
+wiki/
